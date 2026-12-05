@@ -373,6 +373,6 @@ Regiões do `eleicao.c`:
 - **Nome:** Rodrigo Lemes Zago
 - **Nome:** Clara Magalhaes dos Santos
 - **Disciplina:** Sistemas Distribuídos
-- **Professor(a):** Diego Nunes Molinos
+- **Professor:** Diego Nunes Molinos
 - **Instituição:** Universidade Federal de Uberlândia
 - **Semestre:** 2026/02
