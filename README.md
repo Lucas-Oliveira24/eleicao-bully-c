@@ -366,13 +366,15 @@ Regiões do `eleicao.c`:
 
 ## Autores
 
-- **Nome:** Gustavo Henrique Venâncio Meirelles de Souza
-- **Nome:** Daniel Vilano Soares
-- **Nome:** Lucas Gabriel de Carvalho Silva Oliveira
-- **Nome:** Vitor Costa Andrade
-- **Nome:** Rodrigo Lemes Zago
-- **Nome:** Clara Magalhaes dos Santos
-- **Disciplina:** Sistemas Distribuídos
-- **Professor:** Diego Nunes Molinos
-- **Instituição:** Universidade Federal de Uberlândia
-- **Semestre:** 2026/02
+**Nomes:**
+- Gustavo Henrique Venâncio Meirelles de Souza
+- Daniel Vilano Soares
+- Lucas Gabriel de Carvalho Silva Oliveira
+- Vitor Costa Andrade
+- Rodrigo Lemes Zago
+- Clara Magalhães dos Santos
+  
+**Disciplina:** Sistemas Distribuídos  
+**Professor:** Diego Nunes Molinos  
+**Instituição:** Universidade Federal de Uberlândia  
+**Semestre:** 2026/02
