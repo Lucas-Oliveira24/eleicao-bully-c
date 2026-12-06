@@ -239,7 +239,7 @@ O `pstree` pode exigir `sudo apt install psmisc`. Cada nó deve aparecer com **3
 
 - **Menos nós:** `./eleicao 3` e derrube o líder (`kill 3`) para ver o nó 2 assumir.
 - **Derrubar um nó que não é líder:** `kill 2` não causa eleição, pois o líder continua enviando heartbeat.
-- **Voltar um nó menor:** `kill 1` e `start 1`; o nó 1 reconhece o líder atual pelo heartbeat e não toma a liderança.
+- **Voltar um nó menor:** `kill 1` e `start 1`; o nó 1 não toma a liderança. Ele passa a reconhecer o líder atual, seja por um heartbeat, seja por uma nova rodada de eleição que os nós maiores disparam ao receber o `ELECTION` dele (o líder continua o mesmo).
 - **Alterar os tempos:** edite as constantes do topo do `eleicao.c` (veja a tabela abaixo) e recompile.
 
 ## Como funciona
