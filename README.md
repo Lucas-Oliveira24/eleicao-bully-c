@@ -222,7 +222,7 @@ Este comando executa exatamente o roteiro acima, sem digitar nada, e filtra as l
 [20:47:21.485] [nó 1] COORDINATOR <- nó 5: novo líder é o 5
 ```
 
-Várias eleições simultâneas após a queda do líder são **esperadas**: todos os seguidores detectam o timeout quase ao mesmo tempo. O Bully resolve isso, pois quem recebe OK de um nó maior desiste, e só o maior ID vivo se declara líder.
+Várias eleições simultâneas após a queda do líder são esperadas: os seguidores detectam o timeout quase ao mesmo tempo, e os que ainda não detectaram iniciam a própria eleição ao receber um ELECTION de um nó menor.
 
 ### Verificar os processos e as threads (opcional)
 
